@@ -10,12 +10,10 @@ tabular dataset today, bet on gradient-boosted trees. Multi-year
 benchmarks and Kaggle post-mortems from the tabular era through the
 present continue to show gradient boosting — XGBoost, LightGBM,
 CatBoost, or scikit-learn's `HistGradientBoosting*` — at or near the
-top of the leaderboard for structured supervised learning.<!-- needs-research:
-verify with the Grinsztajn et al. 2022 paper
-(https://arxiv.org/abs/2207.08815) "Why do tree-based models still
-outperform deep learning on tabular data?" and the Kaggle "State of
-Machine Learning and Data Science" survey — cite the most recent
-year's numbers. -->
+top of the leaderboard for structured supervised learning (Grinsztajn,
+Oyallon & Varoquaux 2022, <https://arxiv.org/abs/2207.08815>; Kaggle
+"2022 Machine Learning & Data Science Survey",
+<https://www.kaggle.com/competitions/kaggle-survey-2022>).
 
 This chapter covers the algorithm (gradient boosting), the four
 implementations you will actually use, and the practical decisions —

@@ -380,11 +380,11 @@ references follow.
   is the systems-level view of the same territory. Pairs with
   `mod-107` more than with this module, but the section on
   ensembling in production is directly relevant to chapter 06.
-- **Kaggle — "State of Machine Learning and Data Science" survey.**
-  <https://www.kaggle.com/kaggle-survey-2022>
-  <!-- needs-research: swap in the most recent year's survey when a
-  new one is published; Kaggle typically releases annually. -->
-  Empirical evidence for the "gradient boosting is still the
+- **Kaggle — "2022 Machine Learning & Data Science Survey".**
+  <https://www.kaggle.com/competitions/kaggle-survey-2022>
+  The most recent instalment of Kaggle's annual survey (the 2023
+  "AI Report" and later years did not re-run the practitioner-tooling
+  survey). Empirical evidence for the "gradient boosting is still the
   practitioner default on tabular data" claim in chapter 01.
 
 ## Datasets used in the exercises
@@ -415,4 +415,3 @@ references follow.
   Larger classification dataset (11M rows) — exercise-03 optional
   scale target.
 
-<!-- needs-research: on each autonomous research cycle, verify these URLs still resolve and swap in the current stable-version page when a project promotes a new major (scikit-learn 1.x, XGBoost 2.x → 3.x, LightGBM 4.x → 5.x, Optuna 3.x → 4.x, shap 0.x → 1.x, etc.). -->

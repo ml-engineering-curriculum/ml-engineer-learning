@@ -79,11 +79,11 @@ features are all binary and the "irrelevant" features are all
 continuous with many uniques, impurity importance can rank the
 noise above the signal. Strobl et al. (2007) documented this and
 proposed permutation importance as a partial fix — same story
-applies to modern implementations.<!-- needs-research: cite Strobl,
-Boulesteix, Zeileis, Hothorn (2007) "Bias in random forest
-variable importance measures: illustrations, sources and a
-solution", BMC Bioinformatics:
-https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-8-25 -->
+applies to modern implementations (Strobl, Boulesteix, Zeileis &
+Hothorn, "Bias in random forest variable importance measures:
+illustrations, sources and a solution", *BMC Bioinformatics* 8:25
+(2007),
+<https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-8-25>).
 
 ### Bias toward the "top of the tree"
 
@@ -357,10 +357,10 @@ freq = pd.Series(np.mean(selections, axis=0), index=X.columns)
 stable = freq[freq >= 0.8].sort_values(ascending=False)
 ```
 
-Meinshausen and Bühlmann (2010) — "Stability selection" — is the
-canonical reference for this technique.<!-- needs-research: cite
-Meinshausen & Bühlmann 2010, JRSS-B:
-https://rss.onlinelibrary.wiley.com/doi/10.1111/j.1467-9868.2010.00740.x -->
+Meinshausen and Bühlmann (2010) — "Stability selection", *JRSS-B*
+72(4), 417–473,
+<https://rss.onlinelibrary.wiley.com/doi/10.1111/j.1467-9868.2010.00740.x>
+— is the canonical reference for this technique.
 
 Stability selection over Lasso is the go-to when you need to *name*
 the important features for a scientific / regulatory audience.

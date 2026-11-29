@@ -19,13 +19,14 @@ because it recasts many earlier interpretation methods — LIME, DeepLIFT,
 Layer-Wise Relevance Propagation, integrated gradients — as
 approximations of the same underlying quantity: the Shapley value
 from cooperative game theory. Lundberg and Lee (2017) introduced the
-framework; the same authors' TreeSHAP paper (2020) gave the fast
+framework ("A Unified Approach to Interpreting Model Predictions",
+NeurIPS, <https://arxiv.org/abs/1705.07874>); the same authors'
+TreeSHAP paper (Lundberg et al., "From local explanations to global
+understanding with explainable AI for trees", *Nature Machine
+Intelligence* 2, 56–67 (2020),
+<https://www.nature.com/articles/s42256-019-0138-9>) gave the fast
 exact algorithm for tree ensembles that made SHAP practical in
-production.<!-- needs-research: cite Lundberg & Lee 2017 "A Unified
-Approach to Interpreting Model Predictions" (NeurIPS,
-https://arxiv.org/abs/1705.07874) and Lundberg et al. 2020 "From local
-explanations to global understanding with explainable AI for trees"
-(Nature Machine Intelligence, https://www.nature.com/articles/s42256-019-0138-9). -->
+production.
 
 The `shap` Python library implements all of this. It is not
 maintained by scikit-learn; it is a third-party dependency, but it

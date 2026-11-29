@@ -20,12 +20,9 @@ comparisons between deep-learning approaches for tabular data (TabNet,
 FT-Transformer, SAINT, and others) and mature gradient-boosting
 libraries (XGBoost, LightGBM, CatBoost) have repeatedly found the
 tree-based methods competitive or superior on standard tabular
-benchmarks.<!-- needs-research: verify against the Shwartz-Ziv &
-Armon 2022 "Tabular Data: Deep Learning is Not All You Need" paper
-(https://arxiv.org/abs/2106.03253) and the Grinsztajn et al. 2022
-"Why do tree-based models still outperform deep learning on tabular
-data?" paper (https://arxiv.org/abs/2207.08815). Update wording if
-the current consensus has shifted. -->
+benchmarks (Shwartz-Ziv & Armon 2022, *Information Fusion*,
+<https://arxiv.org/abs/2106.03253>; Grinsztajn, Oyallon & Varoquaux
+2022, NeurIPS, <https://arxiv.org/abs/2207.08815>).
 
 Deep learning is not off the table — `mod-105` is about it, and for
 images, text, and audio it is the right tool. But for the workflow

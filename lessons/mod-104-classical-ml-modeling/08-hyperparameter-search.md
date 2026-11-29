@@ -96,9 +96,9 @@ search over the same total number of trials as grid search finds
 better configurations. The reason: most hyperparameters have a
 "long tail" of importance — a few matter a lot, most matter little.
 Grid search wastes trials varying the unimportant ones; random
-search does not.<!-- needs-research: verify against Bergstra &
-Bengio 2012, "Random Search for Hyper-Parameter Optimization",
-JMLR: https://www.jmlr.org/papers/v13/bergstra12a.html. -->
+search does not (Bergstra & Bengio, "Random Search for Hyper-Parameter
+Optimization", *JMLR* 13 (2012), 281–305,
+<https://www.jmlr.org/papers/v13/bergstra12a.html>).
 
 `RandomizedSearchCV` samples from distributions:
 
