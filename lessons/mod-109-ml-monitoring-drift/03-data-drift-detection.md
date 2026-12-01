@@ -80,7 +80,10 @@ Rules of thumb widely cited in the industry:
 - `0.1 ≤ PSI < 0.2` — moderate shift, investigate.
 - `PSI ≥ 0.2` — significant shift, act.
 
-<!-- needs-research: the 0.1 / 0.2 thresholds are folk wisdom from credit scoring rather than a peer-reviewed cutoff — cite a specific primary source (Karakoulas or the SAS whitepapers if you can trace them) or drop the specific numbers in favour of "calibrate empirically." -->
+These cutoffs are credit-scoring folk wisdom with no
+canonical peer-reviewed source; treat them as a starting
+point and calibrate empirically per feature (see
+"Thresholds — calibrate, don't guess" below).
 
 Two implementation gotchas:
 
@@ -239,9 +242,10 @@ drift_score = 2 * abs(auc - 0.5)  # ∈ [0, 1]
 
 Cheap, model-agnostic, works on mixed dtypes, and — the
 best part — the classifier's feature importances tell
-you *which* features carried the drift.
-
-<!-- needs-research: attach the Lopez-Paz & Oquab (2017) "Revisiting Classifier Two-Sample Tests" citation and the arXiv URL to strengthen this attribution. -->
+you *which* features carried the drift. See Lopez-Paz &
+Oquab, "Revisiting Classifier Two-Sample Tests" (ICLR
+2017, [arXiv:1610.06545](https://arxiv.org/abs/1610.06545)),
+for the formal treatment.
 
 ### Maximum Mean Discrepancy (MMD)
 

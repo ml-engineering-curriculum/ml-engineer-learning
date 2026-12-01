@@ -170,16 +170,15 @@ your own only where the library falls short.
   JSD for probability-mass comparisons. Note that
   SciPy returns the square root of the divergence;
   square it for the JSD scalar.
-- **Karakoulas, Grigoris. "Empirical Validation of
-  Retail Credit-Scoring Models" (RMA Journal, 2004).**
-  <!-- needs-research: this paper is often cited as
-  the origin of the PSI cutoffs (< 0.1, 0.1–0.2, ≥
-  0.2) used across credit scoring; the actual
-  citation is behind the RMA paywall and difficult
-  to verify. Confirm the reference (author, year,
-  journal issue) and swap in a stable URL, or drop
-  the specific attribution in favour of "widely
-  used industry heuristics." -->
+- **PSI cutoffs (< 0.1, 0.1–0.2, ≥ 0.2) — industry
+  folk wisdom.** The thresholds in chapter 03 are
+  widely used credit-scoring heuristics that are
+  commonly attributed to Karakoulas, G., "Empirical
+  Validation of Retail Credit-Scoring Models" (RMA
+  Journal, 2004). No open, authoritative URL exists
+  for the primary source; treat the cutoffs as a
+  starting point and calibrate per feature on
+  historical data as chapter 03 describes.
 - **Lopez-Paz, David, and Maxime Oquab. "Revisiting
   Classifier Two-Sample Tests" (ICLR 2017).**
   <https://arxiv.org/abs/1610.06545>
@@ -279,14 +278,10 @@ your own only where the library falls short.
 
 ## Chapter 05 — Ground-truth collection loops
 
-- **Ekaterina Feklistov, & the Google Blog. "Data
+- **Sambasivan, Nithya, et al. "'Everyone wants to
+  do the model work, not the data work': Data
   Cascades in High-Stakes AI" (CHI 2021).**
-  <!-- needs-research: the actual paper is Sambasivan,
-  Nithya, et al., "'Everyone wants to do the model
-  work, not the data work': Data Cascades in
-  High-Stakes AI" (CHI 2021). Confirm the author
-  ordering and swap the citation to the ACM DL URL
-  <https://dl.acm.org/doi/10.1145/3411764.3445518>. -->
+  <https://dl.acm.org/doi/10.1145/3411764.3445518>
   Chapter 05's "labels are hard and delayed and
   often biased" argument condenses this paper.
   Required reading.
@@ -409,19 +404,15 @@ your own only where the library falls short.
   <https://www.etsy.com/codeascraft/blameless-postmortems/>
   The short essay that popularised blameless
   post-mortems as a cultural norm.
-- **Rein, Andreas, et al. "Underspecification
+- **D'Amour, Alexander, et al. "Underspecification
   Presents Challenges for Credibility in Modern
   Machine Learning" (JMLR, 2022).**
   <https://jmlr.org/papers/v23/20-1335.html>
-  D'Amour et al.'s paper on underspecification.
+  The ~40-author paper on underspecification.
   Explains why two models with equivalent training-
   time performance can behave very differently under
   distribution shift — the case chapter 07 walks a
   regression through.
-  <!-- needs-research: verify the author list here;
-  the paper is often cited as "D'Amour et al." with
-  ~40 authors and I want to make sure the primary
-  attribution is not mis-stated. -->
 
 ## Adjacent standards and specifications
 
@@ -475,21 +466,3 @@ synthetic drift" step:
   The classic credit-scoring dataset the industry
   uses for PSI examples. Suitable when exercise-02
   wants a domain-realistic PSI walkthrough.
-
-<!-- needs-research: on each autonomous research
-cycle, verify these URLs still resolve. In
-particular: (a) Evidently / whylogs / NannyML /
-Alibi Detect docs (all four ship on aggressive
-release cadences and page structures shift);
-(b) SciPy documentation (URLs stable across minor
-versions but occasionally reorganised);
-(c) Google Cloud MLOps whitepaper URL (Google
-docs URLs have redirected in the past);
-(d) Prometheus docs and OpenTelemetry docs (both
-occasionally shuffle when they cut major
-versions); (e) River docs (successor to
-scikit-multiflow, still stabilising); (f) SRE
-book / workbook (`sre.google` has redirected
-before); (g) NYC TLC page (URL has moved
-across nyc.gov reorganisations). Swap in current
-pages when a doc URL 404s. -->

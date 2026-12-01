@@ -132,13 +132,17 @@ detection reduces to:
   fine while a specific slice regresses.
 
 Concept drift detection in the online-learning literature
-(ADWIN, DDM, EDDM, KSWIN, HDDM) tends to assume labels
-arrive with each new sample. In production ML the more
-common shape is batched, delayed labels — a nightly join,
-a weekly cohort. The change-detection algebra is the
-same; the cadence is different.
-
-<!-- needs-research: verify that these algorithm names (ADWIN, DDM, EDDM, KSWIN, HDDM) still map to widely referenced implementations (e.g., River / scikit-multiflow) and cite the survey paper (Gama et al., 2014 "A survey on concept drift adaptation") for grounding. -->
+(ADWIN, DDM, EDDM, KSWIN, HDDM — all shipped in
+[`river.drift`](https://riverml.xyz/), the maintained
+successor to scikit-multiflow) tends to assume labels
+arrive with each new sample. For a grounding survey see
+Gama et al., "A Survey on Concept Drift Adaptation,"
+ACM Computing Surveys 2014
+([doi:10.1145/2523813](https://dl.acm.org/doi/10.1145/2523813)).
+In production ML the more common shape is batched,
+delayed labels — a nightly join, a weekly cohort. The
+change-detection algebra is the same; the cadence is
+different.
 
 ## Performance estimation without labels
 
@@ -170,7 +174,16 @@ from the live prediction stream, without waiting for
   estimation; NannyML's `PerformanceEstimator` is a
   practical implementation.
 
-<!-- needs-research: cite the NannyML documentation directly for CBPE / DLE and, if possible, the underlying papers. Also flag whether these methods are still considered SOTA as of the current curriculum revision. -->
+CBPE and DLE are methods documented and maintained by
+NannyML itself rather than introduced in a standalone
+peer-reviewed paper; the primary references are the
+project docs
+([CBPE](https://nannyml.readthedocs.io/en/stable/how_it_works/performance_estimation.html),
+[DLE](https://nannyml.readthedocs.io/en/stable/tutorials/performance_estimation/regression_performance_estimation.html)).
+They remain the most widely adopted label-free
+performance-estimation techniques in the open-source
+MLOps toolchain at the time of this revision; expect that
+to shift as the field evolves.
 
 The catch with all of them: they only work while the
 assumption they rest on holds. CBPE assumes calibration
