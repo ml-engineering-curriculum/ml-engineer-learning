@@ -153,9 +153,8 @@ data is not representative of the ground truth.
 Documented publicly for years — the Chicago Strategic
 Subject List, Los Angeles's PredPol deployment, the
 COMPAS risk-scoring investigation by ProPublica in
-2016. <!-- needs-research: cite specific ProPublica /
-academic references from resources.md when
-integrating -->
+2016 ([Angwin, Larson, Mattu, and Kirchner, "Machine
+Bias"](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)).
 
 Why it goes wrong:
 
@@ -321,10 +320,12 @@ downweighted in the training set by its expected
 click-through-rate at that position, so higher-ranked
 items don't get credit for their position. Netflix,
 YouTube, and the search engines all publish papers on
-their specific variants — the specific method matters
-less than the fact that *some* method is applied.
-<!-- needs-research: cite Chen et al. 2019 (YouTube),
-Joachims et al. IPS papers when integrating references -->
+their specific variants (e.g., [Joachims et al.,
+WSDM 2017](https://arxiv.org/abs/1608.04468) for the
+IPS formulation; [Chen et al., WSDM
+2019](https://arxiv.org/abs/1812.02353) for YouTube's
+top-K off-policy correction) — the specific method
+matters less than the fact that *some* method is applied.
 
 For scoring / approval systems, the analogue is
 selection-adjusted training: the model is trained on

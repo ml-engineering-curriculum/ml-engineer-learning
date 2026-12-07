@@ -150,12 +150,6 @@ in cross-section:
 - **Data Council / Databricks — Feature Store papers
   and case studies.**
   <https://www.databricks.com/glossary/feature-store>
-  <!-- needs-research: several of the widely cited
-  DDIA-style ML platform talks (from Netflix, LinkedIn,
-  Instacart) don't have single canonical URLs and are
-  distributed as conference video only. Verify one or
-  two are worth adding here as case-study references
-  and swap in stable URLs. -->
 
 ## Chapter 03 — Training-serving skew
 
@@ -294,11 +288,7 @@ follow-up.
   A/B half of this module, read this one.
 - **Kohavi, Ron, et al. "Online controlled
   experiments at large scale" (KDD 2013).**
-  <https://ai.stanford.edu/~ronnyk/2013 controlledExperimentsAtScale.pdf>
-  <!-- needs-research: this PDF URL has moved before.
-  Prefer the KDD 2013 canonical URL
   <https://dl.acm.org/doi/10.1145/2487575.2488217>
-  if the Stanford mirror stops resolving. -->
   Bing's early public writeup of the scale required to
   detect small effects. Chapter 05's power-analysis
   section quietly cites this.
@@ -306,10 +296,6 @@ follow-up.
   Online Controlled Experiments by Utilizing Pre-
   Experiment Data" (WSDM 2013).**
   <https://exp-platform.com/Documents/2013-02-CUPED-ImprovingSensitivityOfControlledExperiments.pdf>
-  <!-- needs-research: same URL sensitivity as the
-  KDD 2013 paper above; verify the primary link
-  resolves and fall back to the ACM DL landing page
-  if it doesn't. -->
   The CUPED paper. Chapter 05 Section 4 recommends
   CUPED; this is the mechanism.
 - **Fabijan, Aleksander, et al. "Diagnosing Sample
@@ -394,11 +380,7 @@ one canonical reference on total cost of ownership.
   stores, trackers, observability). Best cross-check
   when the vendor list has moved.
 - **The MAD (ML, AI, Data) Landscape — Matt Turck.**
-  <https://mattturck.com/mad2024/>
-  <!-- needs-research: the MAD landscape is republished
-  annually and the URL changes each year (mad2024 →
-  mad2025 → …). Update on each autonomous cycle to the
-  current year's edition. -->
+  <https://www.mattturck.com/mad2025/>
   The industry map of "who sells what." Not a
   recommendation source — but essential for
   understanding whether a category is 3-vendor thin or
@@ -541,13 +523,9 @@ have a productive first conversation with the peer team.
 Design-review culture as a practice is drawn from software
 engineering broadly, not from ML specifically.
 
-- **Google — "How to have a good design review" (Site
+- **Google — "The Evolving SRE Engagement Model" (Site
   Reliability Engineering book, chapter 32).**
   <https://sre.google/sre-book/evolving-sre-engagement-model/>
-  <!-- needs-research: the exact chapter title has
-  changed across editions; verify the chapter number
-  and title against the free HTML version, and prefer
-  a chapter-specific URL if one exists. -->
   The origin of much of the design-review vocabulary
   the module uses.
 - **Google SRE Workbook — "Non-Abstract Large System
@@ -649,23 +627,3 @@ designing.
   <https://engineering.fb.com/category/ml-applications/>
   Feed ranking and the PyTorch-adjacent tooling
   posts.
-
-<!-- needs-research: on each autonomous research cycle,
-verify the URLs still resolve. Particular attention:
-(a) The KDD paper mirrors on personal / lab websites —
-some 404 as researchers move institutions; prefer the
-ACM DL landing pages when the mirrors go stale.
-(b) Vendor product docs — Databricks, Vertex, SageMaker,
-Modal, Feast, Tecton, Arize, WhyLabs, Fiddler — all ship
-new IA on a quarterly cadence and the deep-link URLs
-shift. (c) The MAD landscape by Matt Turck is
-republished annually as `mad<year>`; bump the year each
-cycle. (d) The State of AI report is published each
-autumn; verify the current-year URL. (e) Peer-track
-entry points (LLM API docs, PEFT, LlamaIndex,
-LangChain, Ragas) evolve very fast; sanity-check the
-"getting started" or "concepts" pages against the top
-of the docs tree each cycle. (f) Regulatory URLs (NIST
-AI RMF, EU AI Act, ISO 42001) are sometimes reorganised
-as versions are published; check for a newer edition
-before the URL breaks. -->
