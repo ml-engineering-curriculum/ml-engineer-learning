@@ -39,9 +39,7 @@ references follow.
   chapter 02 treats as the good shape for JSON at scale.
 - **Wes McKinney — "Apache Arrow and the '10 Things I Hate About
   pandas'" (blog post, 2017).**
-  Searchable at <https://wesmckinney.com/>.
-  <!-- needs-research: verify current permalink; the post has moved
-  URLs at least once. -->
+  <https://wesmckinney.com/blog/apache-arrow-pandas-internals/>
   Context on why the Arrow-backed `dtype_backend` matters — from
   the creator of Pandas.
 
@@ -359,11 +357,9 @@ references follow.
   drift-detection service. Chapter 10 names it alongside
   `evidently` for the drift-detection tier.
 - **Population Stability Index (PSI) — academic reference.**
-  <!-- needs-research: cite the primary academic treatment of PSI.
-  Candidate: Yurdakul, B. "Statistical Properties of Population
-  Stability Index" (dissertation, Western Michigan University,
-  2018). Verify title, year, and canonical URL before promoting to
-  a real citation. -->
+  Yurdakul, B. "Statistical Properties of Population Stability Index"
+  (PhD dissertation, Western Michigan University, 2018).
+  <https://scholarworks.wmich.edu/dissertations/3208/>
   The PSI thresholds chapter 10 uses (< 0.10 stable, 0.10–0.25
   moderate, > 0.25 severe) are practitioner rules of thumb from the
   credit-risk literature; treat them as calibration starting
@@ -432,5 +428,3 @@ references follow.
   <https://data.cityofchicago.org/Transportation/Taxi-Trips/wrvz-psew>
 - **Titanic (Kaggle).**
   <https://www.kaggle.com/competitions/titanic>
-
-<!-- needs-research: on each autonomous research cycle, verify these URLs still resolve and swap in the current stable-version page when a project promotes a new major (pandera 0.x → 1.x, GX 1.x → 2.x, scikit-learn 1.x, Pandas 2.x → 3.x, PyTorch 2.x → 3.x, etc.). -->

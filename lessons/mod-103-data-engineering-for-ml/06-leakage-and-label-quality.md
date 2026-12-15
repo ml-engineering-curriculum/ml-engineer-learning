@@ -267,12 +267,12 @@ as good as its labels. Two truths:
 
 If you have inter-annotator agreement data (multiple labellers per
 example), Cohen's kappa or the equivalent gives you a lower bound
-on noise: `noise ≈ 1 - agreement`. For image datasets the ImageNet
-authors estimated label error at roughly 3–6%; landmark surveys
-have found similar rates in text and audio datasets.<!-- needs-research:
-verify with the "Pervasive Label Errors" paper (Northcutt et al.
-2021) and cite: https://arxiv.org/abs/2103.14749 → confirm current
-citation and update rate estimates. -->
+on noise: `noise ≈ 1 - agreement`. Northcutt et al. (2021, "Pervasive
+Label Errors in Test Sets Destabilize Machine Learning Benchmarks,"
+NeurIPS Datasets and Benchmarks Track, <https://arxiv.org/abs/2103.14749>)
+found an average of at least 3.3% label errors across 10 commonly used
+image, text, and audio benchmarks, with roughly 6% in the ImageNet
+validation set.
 
 If you don't have multi-annotator data, one accessible test:
 

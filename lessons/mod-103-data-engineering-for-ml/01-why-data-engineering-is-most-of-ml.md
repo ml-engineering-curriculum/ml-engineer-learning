@@ -31,10 +31,7 @@ tripwire that fires when the upstream data changes shape — is
 There is a widely repeated industry heuristic that data preparation
 takes 80% of a data project's time. The exact percentage is folklore
 and varies by survey, but every practitioner survey that has asked
-the question puts data work well above modelling.<!-- needs-research:
-verify the current AnacondA/Kaggle/Anaconda State of Data Science
-survey number and cite it here with year and URL; only cite if a
-recent survey (last 3 years) reports it. --> The number matters less
+the question puts data work well above modelling. The number matters less
 than the ordering: the model is not usually the bottleneck; the data
 pipeline is.
 
