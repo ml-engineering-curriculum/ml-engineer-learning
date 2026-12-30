@@ -165,9 +165,11 @@ scripted = torch.jit.script(model.eval())
 scripted.save("artifact/model.pt")
 ```
 
-`torch.export` (introduced in PyTorch 2.x) is the newer
-successor and produces an `ExportedProgram` — read the PyTorch
-2.x export documentation for the current recommendation.
+`torch.export` (introduced in PyTorch 2.1) is now the
+recommended path over TorchScript for new production deployments
+and produces an `ExportedProgram`; `torch.jit.script`/`trace`
+remain functional but are treated as legacy. See the
+[PyTorch export docs](https://docs.pytorch.org/docs/stable/export.html).
 
 **Strengths.** Ships a PyTorch model to any environment that
 has `libtorch`; strips the Python dependency; enables
@@ -177,11 +179,6 @@ graph-level optimisations.
 comprehensions) is not always faithfully captured; `trace`
 loses control flow entirely, `script` requires a subset of
 Python. Debugging conversion errors is its own skill.
-
-<!-- needs-research: as of 2026, confirm the current PyTorch
-recommendation between `torch.jit.script`, `torch.jit.trace`,
-and `torch.export` for production serving. Link the current
-PyTorch export docs. -->
 
 ### MLflow `pyfunc`
 

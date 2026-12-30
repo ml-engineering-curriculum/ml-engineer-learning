@@ -267,10 +267,6 @@ these. Bookmark them once; the rest becomes lookup.
   configurations. Chapter 06's "non-root user, no
   secrets in image, pinned base" advice is a
   subset. Free after registration.
-  <!-- needs-research: the CIS benchmark PDFs are
-  behind a registration wall and the version
-  numbers roll forward; verify the current
-  benchmark version if quoted directly. -->
 
 ## Chapter 07 — Running in CI
 
@@ -560,18 +556,3 @@ options work well:
   Monthly Parquet snapshots. Enough rows to
   exercise the batch job's chunking; realistic
   schema drift between months.
-
-<!-- needs-research: on each autonomous research
-cycle, verify these URLs still resolve. In
-particular: (a) FastAPI / Starlette / Pydantic
-docs (versioning can shift URL structure);
-(b) Gunicorn / Uvicorn versioned pages (`stable`
-vs numbered releases); (c) k6 docs (moved from
-k6.io/docs to grafana.com/docs/k6 in 2023 —
-check that the current canonical is still the
-Grafana host); (d) Kubernetes docs (page names
-occasionally rename between minor releases);
-(e) Ray, Feast, and Triton pages (heavier
-release cadence, versioned URLs); (f) SRE book
-URL (`sre.google` has redirected before). Swap
-in current pages when a doc URL 404s. -->

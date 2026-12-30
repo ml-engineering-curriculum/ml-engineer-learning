@@ -84,20 +84,16 @@ after debugging.
 
 ### `python:3.11-alpine` — the "small image" temptation
 
-Alpine uses musl instead of glibc. Many Python ML wheels
-(`numpy`, `pandas`, `scipy`, `torch`) publish binaries only
-for `manylinux` (glibc). On Alpine, `pip install numpy`
-falls back to compiling from source — slow, fragile, and
-often broken.
+Alpine uses musl instead of glibc. Coverage of `musllinux`
+wheels on PyPI is uneven: `numpy`, `pandas`, and
+`scikit-learn` now publish them, but `torch` does not. On
+Alpine, `pip install torch` falls back to compiling from
+source — slow, fragile, and often broken.
 
 **When it's right:** rarely, for ML. Do not use Alpine as
 the ML serving base image unless you have measured that it
 saves more than it costs; the tradeoff usually goes the
 other way.
-
-<!-- needs-research: as of 2026, confirm which of the major
-Python ML libraries (numpy, pandas, scikit-learn, torch,
-lightgbm, xgboost) publish musl wheels. -->
 
 ### Framework-specific bases
 
